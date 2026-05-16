@@ -18,6 +18,12 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'chevron.left': 'chevron-left',
+  'gamecontroller.fill': 'videogame-asset',
+  'clock.fill': 'access-time',
+  'pencil.circle.fill': 'edit',
+  'checkmark.circle.fill': 'check-circle',
+  'list.bullet.circle.fill': 'list',
 } as IconMapping;
 
 /**
